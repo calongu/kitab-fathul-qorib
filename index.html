@@ -3,51 +3,73 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="color-scheme" content="light">
-<title>Kitab Fathul Qorib | Belajar Fiqih Syafi'i</title>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<title>Kitab Fathul Qorib</title>
 <style>
-*{color-scheme:light !important;box-sizing:border-box;font-family:'Plus Jakarta Sans',sans-serif}
-body{margin:0;background:#F8F6F0 !important;color:#1A1A1A !important}
+body{margin:0;background:#F8F6F0;font-family:sans-serif;color:#111}
 .topbar{background:#0B3D2E;color:#fff;padding:10px 16px;display:flex;justify-content:space-between;font-size:12px}
-.topbar b{color:#E9C46A}
-.hero{background:linear-gradient(135deg,#0B3D2E 0%,#125B44 60%,#1A7A5A 100%);color:#fff !important;padding:36px 20px 28px;text-align:center;border-radius:0 0 30px 30px;position:relative;overflow:hidden}
-.hero .arab{font-family:'Amiri',serif;font-size:52px;line-height:1;margin:0;color:#E9C46A !important}
-.hero h1{font-size:30px;margin:10px 0 6px;color:#fff !important;letter-spacing:-.5px}
-.hero p{font-size:14px;opacity:.9;margin:0 auto;max-width:480px;line-height:1.6;color:#fff !important}
-.pill{display:inline-flex;gap:6px;margin-top:16px;background:rgba(255,255,255,.15);padding:8px 14px;border-radius:100px;font-size:12px;font-weight:600}
-.searchbox{margin:-18px 20px 0;background:#fff !important;border-radius:16px;padding:14px;box-shadow:0 10px 30px rgba(0,0,0,.12);display:flex;gap:10px;position:relative;z-index:2}
-.searchbox input{flex:1;border:1px solid #E5E0D5;background:#F8F6F0 !important;color:#000 !important;padding:12px;border-radius:10px;outline:none}
-.searchbox button{background:#0B3D2E !important;color:#fff !important;border:none;padding:12px 18px;border-radius:10px;font-weight:700}
-.stats{display:flex;gap:10px;padding:16px 20px}
-.stat{flex:1;background:#fff !important;border-radius:14px;padding:14px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.05)}
-.stat b{font-size:20px;color:#0B3D2E !important;display:block}
-.stat span{font-size:11px;color:#777 !important}
-.section{padding:4px 20px 10px}
-.section h2{font-size:18px;margin:10px 0 2px}
-.section p{font-size:13px;color:#777 !important;margin:0 0 14px}
+.hero{background:#0B3D2E;color:#fff;padding:30px 20px;text-align:center;border-radius:0 0 25px 25px}
+.hero .arab{font-size:48px;margin:0;color:#E9C46A}
+.hero h1{font-size:28px;margin:10px 0 6px}
+.hero p{font-size:14px;line-height:1.6;opacity:.9}
+.pill{display:inline-block;margin-top:14px;background:#ffffff22;padding:8px 14px;border-radius:100px;font-size:12px}
+.searchbox{margin:-16px 20px 0;background:#fff;border-radius:14px;padding:12px;display:flex;gap:8px;box-shadow:0 8px 20px rgba(0,0,0,.12)}
+.searchbox input{flex:1;border:1px solid #ddd;background:#F8F6F0;padding:11px;border-radius:10px}
+.searchbox button{background:#0B3D2E;color:#fff;border:none;padding:11px 16px;border-radius:10px;font-weight:700}
+.stats{display:flex;gap:10px;padding:14px 20px}
+.stat{flex:1;background:#fff;border-radius:12px;padding:12px;text-align:center}
+.stat b{font-size:18px;color:#0B3D2E;display:block}
+.stat span{font-size:11px;color:#777}
+.section{padding:0 20px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card{background:#fff !important;border-radius:18px;padding:16px;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.06);border:1px solid #EEE9DD;position:relative;overflow:hidden}
-.card:active{transform:scale(.97)}
-.card .icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:10px}
-.card h3{margin:0 0 4px;font-size:15px;color:#111 !important}
-.card p{margin:0;font-size:12px;color:#777 !important;line-height:1.5}
-.card .link{font-size:12px;font-weight:700;color:#0B3D2E !important;margin-top:10px;display:block}
-.isi{display:none;background:#fff !important;margin:14px 20px;border-radius:18px;padding:20px;box-shadow:0 8px 24px rgba(0,0,0,.08);border-top:5px solid #E9C46A}
-.isi h2{color:#0B3D2E !important;margin-top:0}
-.isi p{color:#333 !important;line-height:1.8;font-size:14px}
-.ai{margin:18px 20px;background:linear-gradient(135deg,#0B3D2E,#1A7A5A);border-radius:20px;padding:20px;color:#fff !important}
-.ai h2{margin:0 0 6px;color:#fff !important}
-.ai p{font-size:13px;opacity:.9;line-height:1.6}
-.ai input{width:100%;padding:13px;border-radius:12px;border:none;outline:none;margin-top:10px;background:#fff !important;color:#000 !important}
-.ai button{width:100%;background:#E9C46A !important;color:#0B3D2E !important;border:none;padding:13px;border-radius:12px;font-weight:800;margin-top:10px}
-#jawaban{display:none;background:#fff !important;color:#222 !important;padding:14px;border-radius:12px;margin-top:12px;line-height:1.7;font-size:14px}
-footer{background:#0B3D2E;color:#fff !important;text-align:center;padding:24px 16px;margin-top:20px;border-radius:30px 30px 0 0}
-footer .arab{font-family:'Amiri',serif;font-size:28px;color:#E9C46A !important}
-.btn-close{background:#0B3D2E !important;color:#fff !important;border:none;padding:10px 18px;border-radius:10px;font-weight:700}
+.card{background:#fff;border-radius:16px;padding:15px;cursor:pointer;border:1px solid #EEE9DD}
+.card h3{margin:8px 0 4px;font-size:15px}
+.card p{margin:0;font-size:12px;color:#777;line-height:1.5}
+.isi{display:none;background:#fff;margin:14px 20px;border-radius:16px;padding:18px;border-top:5px solid #E9C46A}
+.isi p{line-height:1.8;font-size:14px}
+.ai{margin:16px 20px;background:#0B3D2E;border-radius:18px;padding:18px;color:#fff}
+.ai input{width:100%;padding:12px;border-radius:10px;border:none;box-sizing:border-box;margin-top:10px}
+.ai button{width:100%;background:#E9C46A;color:#0B3D2E;border:none;padding:12px;border-radius:10px;font-weight:800;margin-top:10px}
+#jawaban{display:none;background:#fff;color:#222;padding:12px;border-radius:10px;margin-top:12px;line-height:1.7;font-size:14px}
+footer{background:#0B3D2E;color:#fff;text-align:center;padding:20px;margin-top:16px;border-radius:25px 25px 0 0}
+.btn-close{background:#0B3D2E;color:#fff;border:none;padding:10px 16px;border-radius:10px}
 </style>
 </head>
 <body>
-<div class="topbar"><span>🕌 <b>FATHUL QORIB</b> • ONLINE</span><span>GRATIS • TANPA IKLAN</span></div>
-<div class="hero">
-<p class="arab">فتح القريب
+<div class="topbar"><span>🕌 <b>FATHUL QORIB</b></span><span>GRATIS</span></div>
+<div class="hero"><p class="arab">فتح القريب</p><h1>Kitab Fathul Qorib</h1><p>Belajar Fiqih Madzhab Syafi'i dengan bahasa ringan dan mudah dipahami.</p><div class="pill">✨ AI • 📖 6 Bab • 🆓 Gratis</div></div>
+<div class="searchbox"><input id="cari" placeholder="Cari: wudhu, shalat"><button onclick="cariBab()">Cari</button></div>
+<div class="stats"><div class="stat"><b>6</b><span>BAB</span></div><div class="stat"><b>50+</b><span>MATERI</span></div><div class="stat"><b>24/7</b><span>AI</span></div></div>
+<div class="section"><h2>📚 Pilih Bab</h2><div class="grid">
+<div class="card" onclick="buka('thaharah')"><div style="font-size:28px">💧</div><h3>Thaharah</h3><p>Wudhu, Mandi, Najis, Tayamum</p><b style="font-size:12px;color:#0B3D2E">Pelajari →</b></div>
+<div class="card" onclick="buka('shalat')"><div style="font-size:28px">🕌</div><h3>Shalat</h3><p>Syarat, Rukun & Sunnah</p><b style="font-size:12px;color:#0B3D2E">Pelajari →</b></div>
+<div class="card" onclick="buka('zakat')"><div style="font-size:28px">💰</div><h3>Zakat</h3><p>Fitrah & Mal</p><b style="font-size:12px;color:#0B3D2E">Pelajari →</b></div>
+<div class="card" onclick="buka('puasa')"><div style="font-size:28px">🌙</div><h3>Puasa</h3><p>Ramadhan & Sunnah</p><b style="font-size:12px;color:#0B3D2E">Pelajari →</b></div>
+<div class="card" onclick="buka('haji')"><div style="font-size:28px">🕋</div><h3>Haji</h3><p>Rukun & Wajib Haji</p><b style="font-size:12px;color:#0B3D2E">Pelajari →</b></div>
+<div class="card" onclick="buka('muamalah')"><div style="font-size:28px">🤝</div><h3>Muamalah</h3><p>Jual Beli, Nikah</p><b style="font-size:12px;color:#0B3D2E">Pelajari →</b></div>
+</div></div>
+<div id="thaharah" class="isi"><h2>💧 Thaharah</h2><p><b>Wudhu:</b> Niat, basuh muka, tangan sampai siku, usap kepala, basuh kaki, tertib.<br><br><b>Mandi Wajib:</b> Niat, ratakan air ke seluruh tubuh.<br><br><b>Tayamum:</b> Pengganti wudhu dengan debu suci.<br><br><b>Najis:</b> Mukhaffafah, Mutawassithah, Mughalladhah.</p><button class="btn-close" onclick="tutup()">Tutup</button></div>
+<div id="shalat" class="isi"><h2>🕌 Shalat</h2><p><b>Rukun:</b> Niat, Takbir, Berdiri, Fatihah, Ruku, Itidal, Sujud, Duduk, Tasyahud, Salam, Tertib.</p><button class="btn-close" onclick="tutup()">Tutup</button></div>
+<div id="zakat" class="isi"><h2>💰 Zakat</h2><p><b>Fitrah:</b> 2,7 kg beras sebelum shalat Id.<br><b>Mal:</b> Emas, perak, dagang jika nisab & haul.</p><button class="btn-close" onclick="tutup()">Tutup</button></div>
+<div id="puasa" class="isi"><h2>🌙 Puasa</h2><p><b>Ramadhan:</b> Niat malam hari, menahan makan minum dari fajar sampai maghrib.</p><button class="btn-close" onclick="tutup()">Tutup</button></div>
+<div id="haji" class="isi"><h2>🕋 Haji</h2><p><b>Rukun:</b> Ihram, Wukuf, Thawaf, Sai, Tahallul, Tertib.</p><button class="btn-close" onclick="tutup()">Tutup</button></div>
+<div id="muamalah" class="isi"><h2>🤝 Muamalah</h2><p><b>Jual Beli:</b> Ridha, barang suci, harga jelas.<br><b>Nikah:</b> Wali, 2 saksi, ijab qabul, mahar.</p><button class="btn-close" onclick="tutup()">Tutup</button></div>
+<div class="ai"><h2>🤖 Tanya AI</h2><p>Coba: wudhu, tayamum, mandi, batal wudhu, haid, shalat, puasa, zakat, najis.</p><input id="tanya" placeholder="Contoh: Bagaimana cara wudhu?"><button onclick="jawab()">Tanya AI →</button><div id="jawaban"></div></div>
+<footer><div style="font-size:26px;color:#E9C46A">فتح القريب</div><p style="font-size:12px;opacity:.8">© 2026 Kitab Fathul Qorib Online - Gratis</p></footer>
+<script>
+function tutup(){document.querySelectorAll('.isi').forEach(e=>e.style.display='none')}
+function buka(id){tutup();document.getElementById(id).style.display='block';document.getElementById(id).scrollIntoView()}
+function cariBab(){let q=document.getElementById('cari').value.toLowerCase();if(q.includes('wudhu')||q.includes('thaharah')||q.includes('najis')||q.includes('tayamum'))buka('thaharah');else if(q.includes('shalat'))buka('shalat');else if(q.includes('zakat'))buka('zakat');else if(q.includes('puasa'))buka('puasa');else if(q.includes('haji'))buka('haji');else if(q.includes('jual')||q.includes('nikah'))buka('muamalah');else alert('Coba: wudhu, shalat, zakat, puasa, haji, nikah')}
+function jawab(){let q=document.getElementById('tanya').value.toLowerCase();let j=document.getElementById('jawaban');j.style.display='block';
+if(q.includes('tayamum'))j.innerHTML='<b>Tayamum:</b> Niat, usap muka dengan debu suci, lalu usap tangan sampai siku.';
+else if(q.includes('mandi'))j.innerHTML='<b>Mandi Wajib:</b> Niat, ratakan air ke seluruh tubuh.';
+else if(q.includes('batal'))j.innerHTML='<b>Batal Wudhu:</b> Keluar dari qubul/dubur, tidur nyenyak, hilang akal, bersentuhan kulit bukan mahram, menyentuh kemaluan.';
+else if(q.includes('haid'))j.innerHTML='<b>Haid:</b> Darah wanita 9 tahun ke atas, minimal 24 jam, maksimal 15 hari. Haram shalat, puasa, thawaf.';
+else if(q.includes('wudhu'))j.innerHTML='<b>Wudhu:</b> Niat, basuh muka, tangan sampai siku, usap kepala, basuh kaki, tertib.';
+else if(q.includes('shalat'))j.innerHTML='<b>Shalat:</b> Niat, takbir, berdiri, Fatihah, ruku, itidal, sujud, duduk, tasyahud, salam, tertib.';
+else if(q.includes('puasa'))j.innerHTML='<b>Puasa:</b> Niat malam hari, menahan makan minum dari fajar sampai maghrib.';
+else if(q.includes('zakat'))j.innerHTML='<b>Zakat Fitrah:</b> 2,7 kg beras sebelum shalat Id.';
+else if(q.includes('najis'))j.innerHTML='<b>Najis:</b> Mukhaffafah, Mutawassithah, Mughalladhah.';
+else j.innerHTML='Coba: wudhu, tayamum, mandi, batal wudhu, haid, shalat, puasa, zakat, najis.'}
+</script>
+</body>
+</html>
