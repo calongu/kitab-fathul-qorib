@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kitab Fathul Qorib - Belajar Fiqih</title>
+<style>
+body{font-family:sans-serif;margin:0;background:#f7f3e8;color:#222}
+header{background:#0f5132;color:white;text-align:center;padding:30px 15px}
+header h1{margin:0;font-size:28px}
+header p{opacity:.9}
+.menu{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:20px}
+.card{background:white;border-radius:15px;padding:20px;width:150px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.card h3{margin:10px 0 5px;color:#0f5132}
+.card p{font-size:13px;color:#666}
+.ai{background:white;margin:15px;border-radius:15px;padding:20px;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+input{width:100%;padding:12px;border-radius:10px;border:1px solid #ccc;box-sizing:border-box}
+button{background:#0f5132;color:white;border:none;padding:12px 20px;border-radius:10px;margin-top:10px;width:100%}
+#jawaban{background:#f0f7f2;padding:15px;border-radius:10px;margin-top:15px;display:none}
+footer{text-align:center;padding:20px;color:#888;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<h1>📖 Kitab Fathul Qorib</h1>
+<p>Belajar fiqih Syafi'i dengan terjemahan & penjelasan yang mudah dipahami. Dilengkapi AI.</p>
+</header>
+
+<div class="menu">
+<div class="card"><div style="font-size:30px">💧</div><h3>Thaharah</h3><p>Wudhu, Mandi, Najis, Tayamum</p></div>
+<div class="card"><div style="font-size:30px">🕌</div><h3>Shalat</h3><p>Syarat, Rukun, Sunnah Shalat</p></div>
+<div class="card"><div style="font-size:30px">💰</div><h3>Zakat</h3><p>Zakat Fitrah & Zakat Mal</p></div>
+<div class="card"><div style="font-size:30px">🌙</div><h3>Puasa</h3><p>Puasa Ramadhan & Sunnah</p></div>
+<div class="card"><div style="font-size:30px">🕋</div><h3>Haji</h3><p>Rukun & Wajib Haji</p></div>
+<div class="card"><div style="font-size:30px">🤝</div><h3>Muamalah</h3><p>Jual Beli, Nikah, Waris</p></div>
+</div>
+
+<div class="ai">
+<h2>🤖 Tanya AI Fathul Qorib</h2>
+<p>Coba ketik: wudhu, shalat, puasa, zakat, najis</p>
+<input id="tanya" placeholder="Contoh: Bagaimana cara wudhu?">
+<button onclick="jawab()">Tanya AI</button>
+<div id="jawaban"></div>
+</div>
+
+<script>
+function jawab(){
+  let q = document.getElementById('tanya').value.toLowerCase();
+  let j = document.getElementById('jawaban');
+  j.style.display='block';
+  if(q.includes('wudhu')) j.innerHTML = '<b>Wudhu:</b> Niat, membasuh muka, membasuh kedua tangan sampai siku, mengusap sebagian kepala, membasuh kedua kaki sampai mata kaki, tertib.';
+  else if(q.includes('shalat')) j.innerHTML = '<b>Shalat:</b> Rukunnya ada 17, dimulai dari niat, takbiratul ihram, berdiri bagi yang mampu, membaca Al-Fatihah, ruku, itidal, sujud, duduk diantara dua sujud, tasyahud akhir, salam, tertib.';
+  else if(q.includes('puasa')) j.innerHTML = '<b>Puasa:</b> Niat di malam hari, menahan diri dari makan minum dan yang membatalkan dari terbit fajar sampai terbenam matahari.';
+  else if(q.includes('zakat')) j.innerHTML = '<b>Zakat Fitrah:</b> Wajib bagi setiap muslim, sebesar 1 sha (sekitar 2,7 kg beras) dibayarkan sebelum shalat Idul Fitri.';
+  else if(q.includes('najis')) j.innerHTML = '<b>Najis:</b> Ada najis mukhaffafah (air kencing bayi laki-laki), mutawassithah (darah, kotoran), dan mughalladhah (anjing & babi, dibasuh 7x salah satunya dengan tanah).';
+  else j.innerHTML = 'Maaf, AI masih belajar. Coba tanya tentang: wudhu, shalat, puasa, zakat, najis. Untuk penjelasan lengkap, buka bab di atas.';
+}
+</script>
+
+<footer>Website Belajar Kitab Fathul Qorib - Gratis</footer>
+</body>
+</html>
